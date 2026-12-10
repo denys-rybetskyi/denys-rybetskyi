@@ -4,7 +4,7 @@
 <h3 align="center">AI Automation & Integration</h3>
 
 <p align="center">
-  Building reliable AI-powered workflows and business automation systems.
+  Building AI-powered workflows, intelligent integrations and reliable business automation systems.
 </p>
 
 <p align="center">
@@ -17,69 +17,72 @@
 
 ## 👨‍💻 About Me
 
-- Aspiring AI Automation & Integration Engineer
+I'm an aspiring AI Automation & Integration Engineer based in Kyiv, Ukraine.
+
+My focus is on connecting artificial intelligence, APIs, databases and business applications to build practical automation solutions.
+
 - Electronics student at Kyiv Aviation Institute
 - MASC — N8N Pro certified
-- Focused on AI integrations, APIs and business automation
-- Interested in building reliable, scalable automation systems
+- Passionate about AI automation and system integration
+- Focused on practical engineering and continuous learning
 - Open to Junior and Trainee opportunities
 
 ## 🛠️ Technology Stack
 
+### Automation & AI
+
 <p>
   <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
   <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+</p>
+
+### Databases & Data Management
+
+<p>
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/HubSpot-FF7A59?style=for-the-badge&logo=hubspot&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-  <img src="https://img.shields.io/badge/REST_API-2563EB?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Webhooks-7C3AED?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white"/>
+  <img src="https://img.shields.io/badge/NocoDB-2D6CDF?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/JSON-333333?style=for-the-badge&logo=json&logoColor=white"/>
 </p>
 
-## 🚀 Featured Project
+### APIs & Integrations
 
-### NovaFlow AI — Sales & CRM Automation
-
-An end-to-end AI-powered sales automation MVP that processes customer inquiries, qualifies leads, synchronizes CRM records and manages notifications.
-
-| Workflows | n8n Nodes | Integrations | Database Tables |
-| :---: | :---: | :---: | :---: |
-| 7 | 86 | 5 | 4 |
-
-**Key features:**
-
-- AI-powered lead qualification
-- Rule-based lead scoring
-- HubSpot CRM integration
-- Automated Telegram and Gmail notifications
-- Scheduled follow-up reminders
-- Centralized error monitoring
-- Manual recovery and duplicate prevention
-
-**Testing:** End-to-end test passed and five recovery scenarios verified in a demo environment.
+<p>
+  <img src="https://img.shields.io/badge/REST_API-2563EB?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Webhooks-7C3AED?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/OAuth_2.0-374151?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/HubSpot-FF7A59?style=for-the-badge&logo=hubspot&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white"/>
+</p>
 
 ## ⚙️ Technical Focus
 
 - AI and LLM integration
+- AI agents and workflow automation
 - REST APIs and webhooks
-- Modular workflow architecture
-- SQL and relational databases
-- Structured AI outputs
-- Error handling and monitoring
-- Idempotency and recovery
 - Retrieval-Augmented Generation (RAG)
+- Structured AI outputs
+- SQL and relational databases
+- Modular system architecture
+- Error handling and monitoring
+- Idempotency and workflow recovery
 
-## 📚 Currently Learning
+## 🚀 Projects
+
+My portfolio focuses on practical AI automation and business integration systems.
+
+Detailed project documentation, architecture, source files and testing results will be available in individual repositories.
+
+## 📚 Learning Roadmap
 
 - Advanced AI automation
 - Python programming
-- Software engineering fundamentals
 - Git and GitHub
-- System design and integration architecture
+- Software engineering fundamentals
+- System design
+- Scalable integration architecture
 
 ## 🎓 Education & Certifications
 
@@ -92,11 +95,12 @@ Workflow Automation and AI Integration
 ## 🌐 Connect With Me
 
 - [LinkedIn](https://www.linkedin.com/in/denys-rybetskyi/)
-- Based in Kyiv, Ukraine
+- Kyiv, Ukraine
 
 ---
 
 <p align="center">
-  Focused on continuous learning, practical engineering and building valuable solutions.
+  Learn. Build. Improve.
 </p>
+
 
