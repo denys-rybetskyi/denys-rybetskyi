@@ -69,11 +69,23 @@ My focus is on connecting artificial intelligence, APIs, databases and business 
 - Error handling and monitoring
 - Idempotency and workflow recovery
 
+
 ## 🚀 Projects
 
-My portfolio focuses on practical AI automation and business integration systems.
+### [NovaFlow AI — Sales & CRM Automation](https://github.com/denys-rybetskyi/ai-sales-crm-automation)
 
-Detailed project documentation, architecture, source files and testing results will be available in individual repositories.
+AI-powered sales automation system with lead qualification, CRM integration, automated notifications, error monitoring and workflow recovery.
+
+| Workflows | Nodes | Integrations | Database Tables |
+| :---: | :---: | :---: | :---: |
+| 7 | 86 | 5 | 4 |
+
+**Tech Stack:** n8n, JavaScript, OpenAI, HubSpot, Supabase, PostgreSQL, Telegram, Gmail.
+
+[![Repository](https://img.shields.io/badge/View_Project-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/denys-rybetskyi/ai-sales-crm-automation)
+[![Presentation](https://img.shields.io/badge/Presentation-PDF-2563EB?style=for-the-badge)](https://github.com/denys-rybetskyi/ai-sales-crm-automation/blob/main/presentation/NovaFlow_AI_Portfolio.pdf)
+
+
 
 ## 📚 Learning Roadmap
 
